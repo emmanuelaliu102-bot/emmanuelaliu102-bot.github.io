@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>George Emmanuel | Digital Marketing, Web Development, Books &amp; E-commerce</title>
+<meta name="claude:search" content="Portfolio website of George Emmanuel, a digital marketer and web developer based in Trinidad. Netflix-style 3D animated design with rows of services: website development (Shopify, Wix, WordPress, GoHighLevel), book services, marketing and e-commerce. Includes pricing, video testimonials, FAQ and a contact form.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0c;--card:#16161d;--red:#e50914;--text:#f7f7f8;--muted:#b0b0ba;--line:#ffffff1f;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:70px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased;line-height:1.5}
+h1,h2,h3,.disp{font-family:"Bebas Neue",Impact,"Arial Narrow",sans-serif;font-weight:400;letter-spacing:.03em;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.hide{display:none!important}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#000;z-index:60}
+.orb{position:fixed;width:60vmax;height:60vmax;border-radius:50%;background:radial-gradient(#e5091e33,transparent 65%);filter:blur(30px);z-index:0;pointer-events:none;animation:drift 18s ease-in-out infinite alternate}
+.orb.b{background:radial-gradient(#ff6a3d1f,transparent 65%);animation-duration:24s;animation-direction:alternate-reverse}
+@keyframes drift{from{transform:translate(-20vw,-20vh)}to{transform:translate(40vw,30vh)}}
+#splash{min-height:100vh;display:grid;place-items:center;text-align:center;cursor:pointer;perspective:900px;position:relative;z-index:2;padding:0 4vw}
+#splash h1{font-size:clamp(56px,15vw,170px);line-height:.92;animation:intro 2.6s cubic-bezier(.2,.8,.2,1) both;transform-origin:50% 100%;text-shadow:0 0 60px #e5091e66}
+#splash p{color:var(--muted);margin-top:16px;animation:blink 1.6s 1.8s infinite both}
+@keyframes intro{from{opacity:0;transform:rotateX(85deg) translateZ(-300px);letter-spacing:.35em}to{opacity:1;transform:none;letter-spacing:.03em}}
+@keyframes blink{50%{opacity:.3}}
+#who{min-height:100vh;display:grid;place-content:center;text-align:center;padding:24px;perspective:900px;position:relative;z-index:2}
+#who h2{font-size:clamp(38px,7vw,68px);margin-bottom:28px}
+.profiles{display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+.prof{background:none;border:0;width:130px;padding:0;animation:rise .7s both}
+.prof:nth-child(2){animation-delay:.1s}.prof:nth-child(3){animation-delay:.2s}.prof:nth-child(4){animation-delay:.3s}
+@keyframes rise{from{opacity:0;transform:rotateX(60deg) translateY(60px)}to{opacity:1;transform:none}}
+.prof .av{aspect-ratio:1;border-radius:6px;display:grid;place-items:center;font-size:44px;border:3px solid transparent;transition:.2s}
+.prof:hover .av,.prof:focus-visible .av{border-color:#fff;transform:scale(1.08) translateZ(30px)}
+.prof b{display:block;margin-top:10px;color:var(--muted)}
+.prof small{display:block;color:#7b7b86;font-size:12px;margin-top:4px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;display:flex;gap:20px;align-items:center;padding:14px 4vw;background:linear-gradient(#000f,#0000)}
+nav .logo{color:var(--red);font-size:30px;margin-right:auto;text-decoration:none;letter-spacing:.06em}
+nav a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500}nav a:hover{color:#fff}
+nav a.hire{background:var(--red);color:#fff;padding:8px 16px;border-radius:4px;font-weight:600}
+#site{position:relative;z-index:2}
+.hero{min-height:90vh;margin-top:-58px;padding:90px 4vw 40px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:20px;perspective:1200px}
+.hero h1{font-size:clamp(58px,10.5vw,138px);line-height:.9;animation:intro 1.6s both;text-shadow:0 0 50px #e5091e55}
+.role{color:#ff4d57;font-weight:600;margin:12px 0 10px;font-size:clamp(16px,2.4vw,20px);letter-spacing:.04em}
+.hero p{color:#dcdce2;line-height:1.65;max-width:52ch;font-size:clamp(15px,1.9vw,17px)}
+.btns{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.btn{border:0;border-radius:4px;padding:13px 24px;font-weight:600;background:#fff;color:#000;text-decoration:none;display:inline-block;transition:transform .15s,opacity .15s}
+.btn.alt{background:#ffffff26;color:#fff}.btn.red{background:var(--red);color:#fff;box-shadow:0 8px 24px #e5091e55}
+.btn:hover{opacity:.9;transform:translateY(-2px)}
+.scene{height:380px;display:grid;place-items:center;perspective:1000px;transition:transform .15s;transform:rotateY(calc(var(--mx,0)*16deg)) rotateX(calc(var(--my,0)*-12deg))}
+.cube{position:relative;width:210px;height:210px;transform-style:preserve-3d;animation:spin 20s linear infinite}
+@keyframes spin{from{transform:rotateX(-20deg) rotateY(0)}to{transform:rotateX(-20deg) rotateY(360deg)}}
+.face{position:absolute;inset:0;display:grid;place-content:center;text-align:center;border:1px solid #ff4d5a99;background:linear-gradient(135deg,#e5091e77,#14050aaa);font-family:"Bebas Neue",Impact,sans-serif;font-size:25px;letter-spacing:.05em;line-height:1.1;padding:10px;box-shadow:inset 0 0 40px #e5091e55}
+.face i{display:block;font-style:normal;font-size:46px}
+.face:nth-child(1){transform:translateZ(105px)}.face:nth-child(2){transform:rotateY(90deg) translateZ(105px)}.face:nth-child(3){transform:rotateY(180deg) translateZ(105px)}.face:nth-child(4){transform:rotateY(-90deg) translateZ(105px)}.face:nth-child(5){transform:rotateX(90deg) translateZ(105px)}.face:nth-child(6){transform:rotateX(-90deg) translateZ(105px)}
+section{position:relative}
+.wrap{padding:64px 4vw}
+.sh{font-size:clamp(38px,6.4vw,68px);line-height:1;margin-bottom:12px;background:linear-gradient(180deg,#fff 30%,#b9b9c4);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:12px;position:relative}
+.sh::after{content:"";position:absolute;left:0;bottom:0;width:64px;height:4px;background:var(--red);border-radius:2px}
+.sub{color:var(--muted);max-width:60ch;line-height:1.65;margin:14px 0 26px}
+.rv{opacity:0;transform:perspective(900px) rotateX(28deg) translateY(50px);transform-origin:50% 100%;transition:opacity .8s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.tilt{transition:transform .15s ease-out,box-shadow .2s;will-change:transform}
+.tilt:hover{box-shadow:0 18px 40px #e5091e44}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;padding:0 4vw}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:20px;text-align:center;border-bottom:3px solid var(--red)}
+.stat b{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:54px;display:block;line-height:1}
+.stat span{color:var(--muted);font-size:13px}
+.row{padding:22px 0 6px}
+.row h2{font-size:clamp(28px,4vw,38px);padding:0 4vw 6px}
+.row h2 small{font-family:Inter,sans-serif;font-size:13px;color:var(--muted);margin-left:10px;letter-spacing:0}
+.track{display:flex;gap:14px;overflow-x:auto;padding:10px 4vw 22px;scroll-snap-type:x proximity;scrollbar-width:thin}
+.card{flex:0 0 auto;width:clamp(210px,60vw,280px);aspect-ratio:4/3;border:1px solid var(--line);border-radius:6px;padding:0;position:relative;overflow:hidden;text-align:left;scroll-snap-align:start;background-size:cover;background-position:center}
+.card .ico{position:absolute;top:12px;right:14px;font-size:34px;filter:drop-shadow(0 4px 8px #0008)}
+.card .cap{position:absolute;inset:auto 0 0;padding:36px 14px 13px;background:linear-gradient(transparent,#000f)}
+.card .cap b{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:25px;letter-spacing:.04em;display:block;line-height:1.05}
+.card .cap span{font-size:12px;color:#c9c9d1}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:center;perspective:1000px}
+.me{aspect-ratio:4/5;border-radius:8px;border:1px solid var(--line);background:linear-gradient(160deg,#5a0b14,#12060a);background-size:cover;background-position:center top;display:grid;place-items:center;font-size:90px}
+.about p{color:#d4d4db;line-height:1.75;font-size:16px}
+.chips span{display:inline-block;border:1px solid var(--line);background:#ffffff0d;border-radius:999px;padding:6px 14px;margin:0 8px 8px 0;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px;perspective:1000px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:22px;border-top:3px solid var(--red)}
+.box h3{font-size:27px;margin:4px 0 6px}.box p{margin:0;color:#c8c8d0;font-size:14.5px;line-height:1.6}
+.box .n{color:#ff4d57;font-family:"Bebas Neue",Impact,sans-serif;font-size:20px;letter-spacing:.06em}.box .e{font-size:30px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tab{border:1px solid var(--line);background:#ffffff0a;border-radius:999px;padding:9px 20px;font-weight:600}
+.tab[aria-selected=true]{background:var(--red);border-color:var(--red)}
+.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;perspective:1000px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:26px;position:relative;display:flex;flex-direction:column}
+.pc.pop{border-color:var(--red);box-shadow:0 0 0 1px var(--red),0 20px 50px #e5091e33}
+.pc .tag{position:absolute;top:-12px;right:18px;background:var(--red);font-size:12px;font-weight:600;padding:4px 12px;border-radius:999px}
+.pc h3{font-size:28px;color:#ff4d57}
+.amt{font-family:"Bebas Neue",Impact,sans-serif;font-size:60px;line-height:1;margin:6px 0 14px}
+.pc ul{list-style:none;padding:0;margin:0 0 20px;flex:1}
+.pc li{padding:7px 0 7px 26px;position:relative;color:#d4d4db;font-size:14.5px;border-bottom:1px solid #ffffff0f}
+.pc li::before{content:"✓";position:absolute;left:0;color:var(--red);font-weight:700}
+.vg{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;perspective:1000px}
+.vid{aspect-ratio:16/9;border-radius:8px;border:1px solid var(--line);background:linear-gradient(135deg,#2a0a10,#0f0f14);position:relative;overflow:hidden;display:grid;place-items:center;text-align:center;color:var(--muted);font-size:14px;padding:16px}
+.vid .pl{width:62px;height:62px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-size:24px;color:#fff;margin:0 auto 10px;box-shadow:0 0 30px #e5091e88}
+.vid video,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.vcap{margin-top:8px;font-size:14px}.vcap small{color:var(--muted)}
+details{background:var(--card);border:1px solid var(--line);border-radius:6px;margin-bottom:10px;padding:16px 18px}
+summary{cursor:pointer;font-weight:600}
+details p{color:#c8c8d0;line-height:1.65;margin:10px 0 0}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.cta h2{font-size:clamp(46px,10vw,120px);line-height:.95;text-align:center;text-shadow:0 0 50px #e5091e55}
+.cta>p{color:var(--muted);text-align:center;margin:12px 0 34px}
+form{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:22px;display:grid;gap:12px}
+label{font-size:13px;color:var(--muted)}
+input,select,textarea{width:100%;background:#0d0d12;border:1px solid var(--line);border-radius:4px;padding:12px;margin-top:5px}
+textarea{min-height:110px;resize:vertical}
+.ci a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 16px;margin-bottom:10px}
+.ci a b{display:block;font-size:12px;color:var(--muted);font-weight:500}
+footer{background:#050506;border-top:1px solid var(--line);padding:50px 4vw 30px;position:relative;z-index:2}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+footer h3{font-size:24px;margin-bottom:10px;color:#ff4d57}
+footer a{display:block;color:var(--muted);text-decoration:none;margin:7px 0;font-size:14px}footer a:hover{color:#fff}
+footer p{color:var(--muted);font-size:14px;line-height:1.65;margin:0 0 8px}
+.note{margin-top:34px;padding:24px;border-radius:8px;border:1px solid #e5091e55;text-align:center;background:linear-gradient(135deg,#e5091e26,#ffffff08);font-size:17px;line-height:1.65}
+.legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:22px;color:#7b7b86;font-size:13px}
+#modal{position:fixed;inset:0;z-index:70;background:#000c;display:grid;place-items:center;padding:16px;overflow-y:auto;perspective:1000px}
+.mbox{background:#14141a;border:1px solid var(--line);border-radius:10px;max-width:560px;width:100%;overflow:hidden;animation:pop .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes pop{from{opacity:0;transform:rotateX(-30deg) scale(.9)}to{opacity:1;transform:none}}
+.mm{aspect-ratio:16/9;background-size:cover;background-position:center;display:grid;place-items:center;font-size:70px;position:relative}
+.mm video,.mm iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.mb{padding:20px 22px 24px}.mb h2{font-size:38px}.mb p{color:#d0d0d7;line-height:1.65}
+.x{position:absolute;top:10px;right:10px;width:38px;height:38px;border-radius:50%;border:0;background:#000b;font-size:18px;z-index:2}
+@media (max-width:860px){.fg{grid-template-columns:1fr 1fr}.cg,.about{grid-template-columns:1fr}.me{max-width:340px}}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:80px;min-height:auto}.scene{height:280px;order:-1}.cube{width:160px;height:160px}.face{font-size:19px}.face i{font-size:34px}.face:nth-child(1){transform:translateZ(80px)}.face:nth-child(2){transform:rotateY(90deg) translateZ(80px)}.face:nth-child(3){transform:rotateY(180deg) translateZ(80px)}.face:nth-child(4){transform:rotateY(-90deg) translateZ(80px)}.face:nth-child(5){transform:rotateX(90deg) translateZ(80px)}.face:nth-child(6){transform:rotateX(-90deg) translateZ(80px)}nav a:not(.logo):not(.hire){display:none}.wrap{padding:48px 4vw}.btn{padding:12px 20px}}
+@media (max-width:480px){.fg{grid-template-columns:1fr}.pc{padding:22px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="orb"></div><div class="orb b"></div>
+<script>
+/* ===== EDIT HERE. Image/video paths are relative to this file, e.g. "images/george.jpg" ===== */
+const C={
+ name:"GEORGE EMMANUEL",role:"Digital Marketer & Web Developer",photo:"",
+ tagline:"I help businesses, authors and online sellers get seen and get paid. Websites, marketing, book services and e-commerce, delivered on time with no excuses.",
+ email:"georgeemmanuel102@gmail.com",phone:"+234-812-954-0906",whatsapp:"https://wa.me/2348129540906",location:"Trinidad",
+ tiktok:"https://www.tiktok.com/@georgeemmanuelcreative",instagram:"https://www.instagram.com/georgeemmanuel010",facebook:"https://www.facebook.com/",
+ cube:[["🌐","Websites"],["📚","Books"],["📣","Marketing"],["🛍️","E-commerce"],["🎨","Illustration"],["🚀","Growth"]],
+ profiles:[{n:"Business owner",e:"🏢",c:"#e50914",d:"Grow my brand"},{n:"Author",e:"📚",c:"#1fa7d4",d:"Publish & promote"},{n:"Seller",e:"🛒",c:"#e0a526",d:"Sell more online"},{n:"Explorer",e:"🧭",c:"#2fb36a",d:"Just browsing"}],
+ svc:[
+ {t:"Website Development",e:"🌐",c:"7a0f1c,1a0509",img:"",video:"",i:[["Shopify Stores","Complete Shopify store build, theme set-up and product loading."],["Wix Websites","Fast, good-looking Wix sites you can easily edit yourself."],["WordPress Websites","Custom WordPress sites, themes and plugins."],["GoHighLevel Set-up","Funnels, CRM, calendars and automations in GoHighLevel."],["Landing Pages","Focused pages that turn visitors into leads and sales."],["Business Websites","Professional multi-page sites that build trust."],["Website Redesign","Give an old site a modern look and faster speed."],["Maintenance & Support","Updates, backups, security and quick fixes."]]},
+ {t:"Book Services",e:"📚",c:"4a0f5a,12051a",img:"",video:"",i:[["Book Formatting","Clean eBook and print-ready paperback layouts."],["Book Editing","Developmental and line editing to sharpen your story."],["Proofreading","Final checks for spelling, grammar and consistency."],["Children’s Book Illustrations","Colourful, original art for picture books."],["Book Cover Design","Covers that stand out and match your genre."],["Book Promotion","Launch plans and campaigns that reach readers."],["KDP & Publishing Set-up","Upload files and settings done right."],["Author Website","A home for your books, bio and mailing list."]]},
+ {t:"Marketing",e:"📣",c:"0f3a5a,06141f",img:"",video:"",i:[["Social Media Marketing","Content and growth on Instagram, TikTok and Facebook."],["SEO","Rank higher on Google with on-page and technical SEO."],["Google Ads","Search and shopping ads that pay back."],["Meta Ads","Facebook and Instagram ads for reach and sales."],["TikTok Ads","Short-video ads that reach new buyers."],["Email Marketing","Newsletters and automated flows that sell."],["Content Creation","Posts, reels, captions and graphics."],["Brand Strategy","A clear look, voice and plan for your brand."],["Influencer Marketing","Find and work with creators who fit your brand."]]},
+ {t:"E-commerce",e:"🛍️",c:"7a3a0f,1f0e05",img:"",video:"",i:[["Dropshipping","Start and run a dropshipping store step by step."],["Reselling Tips & Blueprint","A clear plan to buy low, sell high and scale."],["Etsy Store Set-up","Shop set-up, listings and Etsy SEO."],["TikTok Shop","Set up and grow sales on TikTok Shop."],["Product Research","Find winning, in-demand products with data."],["Supplier Sourcing","Reliable suppliers, samples and fair pricing."],["Listing Optimisation","Titles, photos and copy that convert."],["Store Ads & Growth","Paid and organic plans to scale sales."]]}
+ ],
+ price:[
+  {k:"Websites",t:[["Basic","$70",["Simple 1 to 3 page site","Mobile-friendly design","Contact form"]],["Standard","$120",["Multi-page website","Basic SEO set-up","Social media links"]],["Premium","$300",["Full custom site or store","Advanced features and funnels","Priority support"]]]},
+  {k:"Books",t:[["Basic","$20",["Basic book formatting","One format (eBook or print)","Fast turnaround"]],["Standard","$70",["Formatting plus light editing","eBook and print layouts","Revisions included"]],["Premium","$150",["Full editing and formatting","Cover or illustration support","Publishing set-up help"]]]},
+  {k:"E-commerce",t:[["Basic","$100",["Product research","Store or shop guidance","Starter listing tips"]],["Standard","$250",["Full store set-up","Optimised product listings","Payments and shipping set-up"]],["Premium","$400",["Complete store build","Marketing launch plan","Priority support"]]]},
+  {k:"Marketing",t:[["Custom","Custom quote",["Priced by the type of marketing","Social media, SEO or ads","Tell me your goal and budget"]]]}
+ ],
+ about:["I’m George Emmanuel, a 23-year-old digital marketer and web developer. I was born in Nigeria and I’m now based in Trinidad.","I’ve spent over 5 years building websites, running marketing, helping authors publish and promote their books, and setting up online stores.","What makes me different: I deliver on time with no excuses, I do more than my clients expect, and I focus on what each client brings to the table."],
+ facts:["23 years old","Born in Nigeria","Based in Trinidad","5+ years of experience"],
+ process:[["Discover","We talk about your goals, audience and budget."],["Plan","I map out the strategy, timeline and price."],["Build","I design, develop, write and set everything up."],["Launch","Everything goes live after careful testing."],["Grow","I track results and keep improving them."]],
+ why:[["⏱️","On time, no excuses","Your deadline is my deadline."],["🎁","More than expected","I go beyond what you asked for."],["🤝","Your goals first","I focus on what you bring to the table."],["🏆","5+ years of experience","Real work across web, books and e-commerce."]],
+ /* video testimonials: v = "videos/client1.mp4" or a YouTube embed link like "https://www.youtube.com/embed/VIDEO_ID" */
+ videos:[{n:"Client name",r:"Business owner",v:""},{n:"Client name",r:"Author",v:""},{n:"Client name",r:"Online seller",v:""}],
+ faq:[["How do I get started?","Send me a message through the form, WhatsApp or email. Tell me what you need and we’ll agree on a plan and price."],["Which platforms do you build on?","Shopify, Wix, WordPress and GoHighLevel, plus custom pages when needed."],["How much do marketing services cost?","Marketing is priced by the type of work. Message me your goal and I’ll send a custom quote."],["Do you help first-time authors?","Yes. I can edit, format, design illustrations and covers, and help you publish and promote."],["Will you deliver on time?","Yes. On-time delivery with no excuses is a promise I keep."]]
+};
+</script>
+
+<section id="splash" tabindex="0" aria-label="Intro. Press to continue"><div><h1 id="sn"></h1><p>Press anywhere to start</p></div></section>
+<section id="who" class="hide"><h2>Who’s watching?</h2><div class="profiles" id="pl"></div></section>
+
+<div id="site" class="hide">
+ <nav><a class="logo disp" href="#top" id="logo"></a><a href="#svc">Services</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#videos">Reviews</a><a class="hire" href="#contact">Hire me</a></nav>
+ <header class="hero" id="top">
+  <div><h1 id="hn"></h1><div class="role" id="hr"></div><p id="ht"></p>
+   <div class="btns"><a class="btn red" href="#svc">Browse services</a><a class="btn alt" href="#pricing">See pricing</a></div></div>
+  <div class="scene" id="scene"><div class="cube" id="cube"></div></div>
+ </header>
+ <section class="rv"><div class="stats" id="stats"></div></section>
+ <section id="svc"><div class="wrap rv" style="padding-bottom:0"><h2 class="sh">What I do</h2><p class="sub">Four services, each with its own set of specialities. Tap any card to see what it covers.</p></div><div id="rows"></div></section>
+ <section class="wrap rv" id="pricing"><h2 class="sh">Pricing</h2><p class="sub">Clear starting prices. Pick a service, compare the plans, then message me for an exact quote.</p><div class="tabs" id="tabs" role="tablist"></div><div class="pg" id="pg"></div></section>
+ <section class="wrap rv" id="about"><div class="about"><div class="me tilt" id="me"></div><div><h2 class="sh">The full story</h2><div id="ab"></div><div class="chips" id="fc2"></div><div class="btns"><a class="btn red" href="#contact">Work with me</a></div></div></div></section>
+ <section class="wrap rv" id="process"><h2 class="sh">How I work</h2><p class="sub">Five simple steps from first message to growing results.</p><div class="grid" id="pr"></div></section>
+ <section class="wrap rv"><h2 class="sh">Why choose me</h2><div class="grid" id="wy" style="margin-top:24px"></div></section>
+ <section class="wrap rv" id="videos"><h2 class="sh">Client video reviews</h2><p class="sub">Real clients, in their own words.</p><div class="vg" id="vg"></div></section>
+ <section class="wrap rv" id="faq"><h2 class="sh">Questions, answered</h2><div id="fq" style="max-width:780px;margin-top:24px"></div></section>
+ <section class="wrap cta rv" id="contact"><h2>To be continued…</h2><p>Your next chapter starts with one message. Let’s build it together.</p>
+  <div class="cg"><form id="form"><label>Your name<input id="fn" required autocomplete="name"></label><label>Your email<input id="fe" type="email" required autocomplete="email"></label><label>Service<select id="fs2"></select></label><label>Message<textarea id="fm" required></textarea></label><button class="btn red" type="submit">Send message</button></form>
+  <div class="ci" id="ci"></div></div></section>
+ <footer>
+  <div class="fg"><div><h3 id="fl"></h3><p id="fb"></p></div><div><h3>Services</h3><div id="fs"></div></div><div><h3>Explore</h3><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#videos">Reviews</a><a href="#faq">FAQ</a><a href="#top">Back to top</a></div><div><h3>Contact</h3><div id="fct"></div></div></div>
+  <div class="note">Thank you for watching. No buffering, no excuses, just a clear plan and work delivered on time. See you in the next episode. 🎬</div>
+  <div class="legal"><span id="cp"></span><span>Digital marketing · Web development · Books · E-commerce</span></div>
+ </footer>
+</div>
+<div id="modal" class="hide" role="dialog" aria-modal="true"><div class="mbox" id="mbox"></div></div>
+
+<script>
+const $=s=>document.getElementById(s);
+const esc=t=>String(t).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+const grad=s=>{const [a,b]=s.c.split(",");return `${s.img?`url('${esc(s.img)}'),`:""}linear-gradient(135deg,#${a},#${b})`};
+const total=C.svc.reduce((n,s)=>n+s.i.length,0);
+$("sn").textContent=C.name;$("logo").textContent=C.name.split(" ")[0];$("fl").textContent=C.name;
+$("hn").textContent=C.name;$("hr").textContent=C.role;$("ht").textContent=C.tagline;$("fb").textContent=C.tagline;
+$("cp").textContent="© "+new Date().getFullYear()+" "+C.name+". All rights reserved.";
+$("cube").innerHTML=C.cube.map(f=>`<div class="face"><i>${f[0]}</i>${esc(f[1])}</div>`).join("");
+$("ab").innerHTML=C.about.map(p=>`<p>${esc(p)}</p>`).join("");
+$("fc2").innerHTML=C.facts.map(f=>`<span>${esc(f)}</span>`).join("");
+if(C.photo)$("me").style.backgroundImage=`url('${C.photo}')`;else $("me").textContent="👤";
+function toWho(){$("splash").classList.add("hide");$("who").classList.remove("hide");scrollTo(0,0)}
+$("splash").onclick=toWho;$("splash").onkeydown=e=>{if(e.key==="Enter"||e.key===" ")toWho()};
+setTimeout(()=>{if(!$("splash").classList.contains("hide"))toWho()},3400);
+$("pl").innerHTML=C.profiles.map(p=>`<button class="prof"><div class="av" style="background:${p.c}">${esc(p.e)}</div><b>${esc(p.n)}</b><small>${esc(p.d)}</small></button>`).join("");
+$("pl").onclick=e=>{if(!e.target.closest(".prof"))return;$("who").classList.add("hide");$("site").classList.remove("hide");scrollTo(0,0);reveal()};
+$("stats").innerHTML=[["5","+","Years of experience"],["4","","Core services"],[total,"+","Specialist skills"],["100","%","On-time delivery goal"]].map(s=>`<div class="stat tilt"><b><em style="font-style:normal" data-n="${s[0]}">0</em>${s[1]}</b><span>${s[2]}</span></div>`).join("");
+$("rows").innerHTML=C.svc.map((s,i)=>`<section class="row rv" id="s${i}"><h2>${esc(s.t)}<small>${s.i.length} services</small></h2><div class="track">${s.i.map((x,j)=>`<button class="card tilt" data-s="${i}" data-j="${j}" style="background-image:${grad(s)}"><span class="ico">${s.e}</span><div class="cap"><b>${esc(x[0])}</b><span>${esc(s.t)}</span></div></button>`).join("")}</div></section>`).join("");
+/* pricing tabs */
+function showPrice(k){$("tabs").querySelectorAll(".tab").forEach((b,i)=>b.setAttribute("aria-selected",i===k));
+ $("pg").innerHTML=C.price[k].t.map((p,i,a)=>`<div class="pc tilt ${a.length>1&&i===1?"pop":""}">${a.length>1&&i===1?'<span class="tag">Most popular</span>':""}<h3>${esc(p[0])}</h3><div class="amt" ${p[1].length>6?'style="font-size:38px;padding:14px 0"':""}>${esc(p[1])}</div><ul>${p[2].map(f=>`<li>${esc(f)}</li>`).join("")}</ul><a class="btn ${i===1||a.length===1?"red":"alt"}" href="#contact" data-pick="${esc(C.price[k].k)}">Get started</a></div>`).join("")}
+$("tabs").innerHTML=C.price.map((p,i)=>`<button class="tab" role="tab" data-k="${i}">${esc(p.k)}</button>`).join("");
+$("tabs").onclick=e=>{const b=e.target.closest(".tab");if(b)showPrice(+b.dataset.k)};showPrice(0);
+$("pr").innerHTML=C.process.map((p,i)=>`<div class="box tilt"><div class="n">Step ${i+1}</div><h3>${esc(p[0])}</h3><p>${esc(p[1])}</p></div>`).join("");
+$("wy").innerHTML=C.why.map(p=>`<div class="box tilt"><div class="e">${p[0]}</div><h3>${esc(p[1])}</h3><p>${esc(p[2])}</p></div>`).join("");
+$("vg").innerHTML=C.videos.map(v=>`<div><div class="vid tilt">${v.v?(/youtu|vimeo/.test(v.v)?`<iframe src="${esc(v.v)}" allowfullscreen title="${esc(v.n)}"></iframe>`:`<video src="${esc(v.v)}" controls playsinline preload="metadata"></video>`):`<div><div class="pl">▶</div>Client video goes here</div>`}</div><div class="vcap"><b>${esc(v.n)}</b> <small>${esc(v.r)}</small></div></div>`).join("");
+$("fq").innerHTML=C.faq.map(f=>`<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("");
+$("fs").innerHTML=C.svc.map((s,i)=>`<a href="#s${i}">${esc(s.t)}</a>`).join("");
+$("fs2").innerHTML=C.svc.map(s=>`<option>${esc(s.t)}</option>`).join("");
+const L=(l,u,t)=>`<a href="${esc(u)}" ${/^http/.test(u)?'target="_blank" rel="noopener"':""}><b>${l}</b>${esc(t)}</a>`;
+$("ci").innerHTML=L("Email","mailto:"+C.email,C.email)+L("WhatsApp",C.whatsapp,C.phone)+L("Call","tel:"+C.phone.replace(/[^+\d]/g,""),C.phone)+L("TikTok",C.tiktok,"@georgeemmanuelcreative")+L("Instagram",C.instagram,"@georgeemmanuel010")+L("Facebook",C.facebook,C.name)+`<a><b>Location</b>${esc(C.location)}</a>`;
+$("fct").innerHTML=`<a href="mailto:${esc(C.email)}">${esc(C.email)}</a><a href="tel:${esc(C.phone.replace(/[^+\d]/g,""))}">${esc(C.phone)}</a><p>${esc(C.location)}</p><a href="${esc(C.tiktok)}" target="_blank" rel="noopener">TikTok</a><a href="${esc(C.instagram)}" target="_blank" rel="noopener">Instagram</a><a href="${esc(C.facebook)}" target="_blank" rel="noopener">Facebook</a>`;
+$("form").onsubmit=e=>{e.preventDefault();const b=`Hi George,\n\nMy name is ${$("fn").value}.\nService: ${$("fs2").value}\n\n${$("fm").value}\n\nReply to: ${$("fe").value}`;location.href=`mailto:${C.email}?subject=${encodeURIComponent($("fs2").value+" enquiry")}&body=${encodeURIComponent(b)}`};
+document.addEventListener("click",e=>{const a=e.target.closest("[data-pick]");if(!a)return;const i=["Websites","Books","Marketing","E-commerce"];const m={Websites:0,Books:1,"E-commerce":3,Marketing:2};$("fs2").selectedIndex=m[a.dataset.pick]??0});
+$("rows").onclick=e=>{const b=e.target.closest(".card");if(!b)return;const s=C.svc[b.dataset.s],x=s.i[b.dataset.j];
+ const m=s.video?(/youtu|vimeo/.test(s.video)?`<iframe src="${esc(s.video)}" allowfullscreen title="${esc(x[0])}"></iframe>`:`<video src="${esc(s.video)}" controls muted playsinline></video>`):"";
+ $("mbox").innerHTML=`<div class="mm" style="background-image:${grad(s)}"><button class="x" aria-label="Close">✕</button>${s.e}${m}</div><div class="mb"><h2>${esc(x[0])}</h2><p><b>${esc(s.t)}</b></p><p>${esc(x[1])}</p><div class="btns"><a class="btn red" href="mailto:${esc(C.email)}?subject=${encodeURIComponent(x[0]+" enquiry")}">Get a quote</a><a class="btn alt" href="${esc(C.whatsapp)}" target="_blank" rel="noopener">WhatsApp me</a></div></div>`;
+ $("modal").classList.remove("hide")};
+const closeM=()=>{$("modal").classList.add("hide");$("mbox").innerHTML=""};
+$("modal").onclick=e=>{if(e.target===$("modal")||e.target.closest(".x"))closeM()};
+document.onkeydown=e=>{if(e.key==="Escape")closeM()};
+document.addEventListener("pointermove",e=>{const t=e.target.closest&&e.target.closest(".tilt");if(!t||e.pointerType==="touch")return;const r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;t.style.transform=`perspective(700px) rotateY(${x*18}deg) rotateX(${-y*18}deg) scale(1.05)`});
+document.addEventListener("pointerout",e=>{const t=e.target.closest&&e.target.closest(".tilt");if(t&&!t.contains(e.relatedTarget))t.style.transform=""});
+$("top").addEventListener("pointermove",e=>{const r=$("top").getBoundingClientRect();$("scene").style.setProperty("--mx",((e.clientX-r.left)/r.width-.5).toFixed(2));$("scene").style.setProperty("--my",((e.clientY-r.top)/r.height-.5).toFixed(2))});
+function count(el){const n=+el.dataset.n,t0=performance.now();(function f(t){const p=Math.min((t-t0)/1500,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)}
+function reveal(){const els=document.querySelectorAll(".rv");
+ if(!("IntersectionObserver" in window)){els.forEach(x=>x.classList.add("in"));document.querySelectorAll("[data-n]").forEach(count);return}
+ const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");en.target.querySelectorAll("[data-n]").forEach(count);io.unobserve(en.target)}}),{threshold:.08});
+ els.forEach(x=>io.observe(x))}
+</script>
+</body>
+</html>
